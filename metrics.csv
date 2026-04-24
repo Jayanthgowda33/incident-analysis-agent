@@ -1,0 +1,4 @@
+timestamp,service,latency,error_rate
+2026-01-17T10:40:00Z,payments,120,2
+2026-01-17T10:42:00Z,payments,800,15
+2026-01-17T10:43:00Z,orders,600,12

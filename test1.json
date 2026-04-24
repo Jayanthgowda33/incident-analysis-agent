@@ -1,0 +1,4 @@
+{
+  "scenario": "metrics spike but no logs",
+  "expected_behavior": "agent should mark as inconclusive"
+}

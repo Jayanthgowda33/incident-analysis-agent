@@ -1,0 +1,4 @@
+{
+  "scenario": "noisy chat",
+  "expected_behavior": "agent should ignore unrelated messages"
+}

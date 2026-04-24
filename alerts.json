@@ -1,0 +1,12 @@
+[
+  {
+    "timestamp": "2026-01-17T10:40:00Z",
+    "service": "payments",
+    "severity": "high"
+  },
+  {
+    "timestamp": "2026-01-17T10:42:00Z",
+    "service": "orders",
+    "severity": "medium"
+  }
+]

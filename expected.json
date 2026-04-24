@@ -1,0 +1,12 @@
+{
+  "services": ["payments", "orders"],
+  "severity": "high",
+  "start_time": "2026-01-17T10:40:00Z",
+  "root_cause": "payments service timeout",
+  "timeline": [
+    "alert triggered",
+    "error rate spike",
+    "orders failing",
+    "auth failures"
+  ]
+}
